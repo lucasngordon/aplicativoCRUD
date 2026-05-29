@@ -1,0 +1,16 @@
+# Ignorar arquivos de compilação do NetBeans
+/build/
+/dist/
+/nbproject/private/
+
+# Ignorar o arquivo local do banco de dados SQLite (todas as extensões comuns)
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignorar arquivos compilados do Java que possam escapar
+*.class
+
+# Ignorar logs e arquivos temporários do sistema operacional
+Thumbs.db
+.DS_Store
